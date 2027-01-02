@@ -32,11 +32,11 @@
 <main class="page">
   <p class="page-eyebrow">Track Tailor</p>
   <h1 data-i18n="title">Privacy Policy</h1>
-  <p class="page-meta" data-i18n="meta">Last updated: May 2026 · Applies to Track Tailor for iOS</p>
+  <p class="page-meta" data-i18n="meta">Last updated: January 2027 · Applies to Track Tailor for iOS</p>
   <p class="lang-notice" data-i18n="disclaimer" hidden></p>
 
   <h2 data-i18n="h_overview">Overview</h2>
-  <p data-i18n="p_overview">Track Tailor is designed with privacy in mind. The app does not collect personal data, does not run its own servers, and does not share information with third parties beyond what is described below.</p>
+  <p data-i18n="p_overview">Track Tailor is designed with privacy in mind. Achim Braml does not run any servers for the app and does not receive your data. The free version shows ads from Google, which processes data as described under “Advertising”.</p>
 
   <h2 data-i18n="h_local">Data stored on your device</h2>
   <p data-i18n="p_local">All playlist configurations, filter rules, and sync history are stored locally on your device in an SQLite database. This data never leaves your device except through iCloud sync (see below) and does not contain any personally identifiable information beyond what you enter voluntarily.</p>
@@ -49,6 +49,23 @@
 
   <h2 data-i18n="h_ads">Advertising</h2>
   <p data-i18n="p_ads_1">The free tier of Track Tailor shows banner ads provided by Google AdMob. AdMob may collect device advertising identifiers and usage data for ad personalization, subject to your App Tracking Transparency (ATT) consent. If you deny tracking, non-personalized ads are shown. Purchasing the Remove Ads subscription removes all advertising from the app.</p>
+  <h3 data-i18n="h_consent">Consent and tracking permission</h3>
+  <p data-i18n="p_consent">At launch, Google’s User Messaging Platform (UMP) checks whether your consent is required where you are (for example in the EEA, the United Kingdom or Switzerland) and, if so, shows a consent dialog.</p>
+  <p data-i18n="p_att">The app also asks for permission to track through Apple’s App Tracking Transparency. Only if you allow it can AdMob use your device’s advertising identifier, for example to show personalised ads.</p>
+  <p data-i18n="p_subscribers">With an active subscription no banner is shown. The consent check and the tracking permission request still run, and Google’s advertising software may still start and process data.</p>
+  <h3 data-i18n="h_addata">Data processed by AdMob</h3>
+  <p data-i18n="p_addata">Google AdMob may process the following data to deliver and measure ads, to analyse usage and to keep the ads working:</p>
+  <ul>
+    <li data-i18n="li_id">Device identifiers (such as the advertising identifier)</li>
+    <li data-i18n="li_loc">Approximate location</li>
+    <li data-i18n="li_ad">Advertising data (such as which ads were shown)</li>
+    <li data-i18n="li_int">Product interactions (such as taps and views)</li>
+    <li data-i18n="li_diag">Diagnostic data (such as crash and performance data)</li>
+  </ul>
+  <p data-i18n="p_addata_2">Your playlists and your Apple Music library are not passed to AdMob.</p>
+  <h3 data-i18n="h_withdraw">Changing or withdrawing consent</h3>
+  <p data-i18n="p_withdraw">Where consent is required, you can change or withdraw it at any time via “Privacy Options” in the app’s settings, under “Legal &amp; Support”.</p>
+  <p data-i18n="p_att_off">You can turn off the tracking permission in the Settings app under Privacy &amp; Security → Tracking.</p>
   <p data-i18n="p_ads_2">For details on how Google uses data, see <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
 
   <h2 data-i18n="h_subs">Subscriptions</h2>
@@ -58,10 +75,10 @@
   <p data-i18n="p_push">The app may register for remote push notifications to receive CloudKit change signals. No notification content is stored or transmitted outside of Apple's infrastructure.</p>
 
   <h2 data-i18n="h_analytics">Analytics and crash reporting</h2>
-  <p data-i18n="p_analytics">The app does not include any third-party analytics or crash reporting SDK. Crash reports may be collected by Apple's standard diagnostic reporting if you have opted in via iOS Settings → Privacy → Analytics & Improvements.</p>
+  <p data-i18n="p_analytics">The app does not include a separate analytics or crash reporting SDK. Google’s advertising SDK does collect diagnostic, performance and interaction data, which may also be used for analytics (see “Advertising”). Crash reports may also be collected by Apple’s standard diagnostic reporting if you have opted in via iOS Settings → Privacy → Analytics &amp; Improvements.</p>
 
   <h2 data-i18n="h_delete">Data deletion</h2>
-  <p data-i18n="p_delete">You can delete all app data at any time by deleting the app from your device. iCloud data can be removed via Settings → [your name] → iCloud → Manage Storage. No data is retained on any external server.</p>
+  <p data-i18n="p_delete">You can delete the data the app stores on your device at any time by deleting the app. iCloud data can be removed via Settings → [your name] → iCloud → Manage Storage. Data processed by Google is subject to Google’s privacy policy.</p>
 
   <h2 data-i18n="h_children">Children's privacy</h2>
   <p data-i18n="p_children">Track Tailor is not directed at children under 13. The app does not knowingly collect data from children.</p>
@@ -88,9 +105,9 @@
     en: {
       pageTitle: "Privacy Policy — Track Tailor",
       title: "Privacy Policy",
-      meta: "Last updated: May 2026 · Applies to Track Tailor for iOS",
+      meta: "Last updated: January 2027 · Applies to Track Tailor for iOS",
       h_overview: "Overview",
-      p_overview: "Track Tailor is designed with privacy in mind. The app does not collect personal data, does not run its own servers, and does not share information with third parties beyond what is described below.",
+      p_overview: "Track Tailor is designed with privacy in mind. Achim Braml does not run any servers for the app and does not receive your data. The free version shows ads from Google, which processes data as described under “Advertising”.",
       h_local: "Data stored on your device",
       p_local: "All playlist configurations, filter rules, and sync history are stored locally on your device in an SQLite database. This data never leaves your device except through iCloud sync (see below) and does not contain any personally identifiable information beyond what you enter voluntarily.",
       h_icloud: "iCloud sync",
@@ -99,15 +116,30 @@
       p_music: "The app requests access to your Apple Music library to create and manage playlists on your behalf. Music catalog searches are performed via Apple’s MusicKit framework. The app does not store your Apple Music credentials — authentication is handled entirely by Apple.",
       h_ads: "Advertising",
       p_ads_1: "The free tier of Track Tailor shows banner ads provided by Google AdMob. AdMob may collect device advertising identifiers and usage data for ad personalization, subject to your App Tracking Transparency (ATT) consent. If you deny tracking, non-personalized ads are shown. Purchasing the Remove Ads subscription removes all advertising from the app.",
+      h_consent: "Consent and tracking permission",
+      p_consent: "At launch, Google’s User Messaging Platform (UMP) checks whether your consent is required where you are (for example in the EEA, the United Kingdom or Switzerland) and, if so, shows a consent dialog.",
+      p_att: "The app also asks for permission to track through Apple’s App Tracking Transparency. Only if you allow it can AdMob use your device’s advertising identifier, for example to show personalised ads.",
+      p_subscribers: "With an active subscription no banner is shown. The consent check and the tracking permission request still run, and Google’s advertising software may still start and process data.",
+      h_addata: "Data processed by AdMob",
+      p_addata: "Google AdMob may process the following data to deliver and measure ads, to analyse usage and to keep the ads working:",
+      li_id: "Device identifiers (such as the advertising identifier)",
+      li_loc: "Approximate location",
+      li_ad: "Advertising data (such as which ads were shown)",
+      li_int: "Product interactions (such as taps and views)",
+      li_diag: "Diagnostic data (such as crash and performance data)",
+      p_addata_2: "Your playlists and your Apple Music library are not passed to AdMob.",
+      h_withdraw: "Changing or withdrawing consent",
+      p_withdraw: "Where consent is required, you can change or withdraw it at any time via “Privacy Options” in the app’s settings, under “Legal &amp; Support”.",
+      p_att_off: "You can turn off the tracking permission in the Settings app under Privacy &amp; Security → Tracking.",
       p_ads_2: 'For details on how Google uses data, see <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google’s Privacy Policy</a>.',
       h_subs: "Subscriptions",
       p_subs: "Subscription purchases are processed by Apple via StoreKit. Achim Braml does not have access to your payment details. Purchase records are managed entirely by Apple.",
       h_push: "Push notifications",
       p_push: "The app may register for remote push notifications to receive CloudKit change signals. No notification content is stored or transmitted outside of Apple’s infrastructure.",
       h_analytics: "Analytics and crash reporting",
-      p_analytics: "The app does not include any third-party analytics or crash reporting SDK. Crash reports may be collected by Apple’s standard diagnostic reporting if you have opted in via iOS Settings → Privacy → Analytics & Improvements.",
+      p_analytics: "The app does not include a separate analytics or crash reporting SDK. Google’s advertising SDK does collect diagnostic, performance and interaction data, which may also be used for analytics (see “Advertising”). Crash reports may also be collected by Apple’s standard diagnostic reporting if you have opted in via iOS Settings → Privacy → Analytics &amp; Improvements.",
       h_delete: "Data deletion",
-      p_delete: "You can delete all app data at any time by deleting the app from your device. iCloud data can be removed via Settings → [your name] → iCloud → Manage Storage. No data is retained on any external server.",
+      p_delete: "You can delete the data the app stores on your device at any time by deleting the app. iCloud data can be removed via Settings → [your name] → iCloud → Manage Storage. Data processed by Google is subject to Google’s privacy policy.",
       h_children: "Children’s privacy",
       p_children: "Track Tailor is not directed at children under 13. The app does not knowingly collect data from children.",
       h_changes: "Changes to this policy",
@@ -121,10 +153,10 @@
     de: {
       pageTitle: "Datenschutzerklärung — Track Tailor",
       title: "Datenschutzerklärung",
-      meta: "Letzte Aktualisierung: Mai 2026 · Gilt für Track Tailor für iOS",
+      meta: "Letzte Aktualisierung: Januar 2027 · Gilt für Track Tailor für iOS",
       disclaimer: "Diese Übersetzung dient nur der Bequemlichkeit — maßgeblich ist die englische Fassung.",
       h_overview: "Überblick",
-      p_overview: "Track Tailor wurde mit Blick auf Datenschutz entwickelt. Die App erhebt keine personenbezogenen Daten, betreibt keine eigenen Server und gibt keine Informationen an Dritte weiter — abgesehen von dem, was im Folgenden beschrieben ist.",
+      p_overview: "Track Tailor wurde mit Blick auf Datenschutz entwickelt. Achim Braml betreibt für die App keine Server und erhält deine Daten nicht. Die kostenlose Version zeigt Werbung von Google; dabei verarbeitet Google Daten wie unter „Werbung“ beschrieben.",
       h_local: "Auf deinem Gerät gespeicherte Daten",
       p_local: "Sämtliche Playlist-Konfigurationen, Filterregeln und Sync-Verläufe werden lokal auf deinem Gerät in einer SQLite-Datenbank gespeichert. Diese Daten verlassen dein Gerät nur über die iCloud-Synchronisierung (siehe unten) und enthalten keine personenbezogenen Informationen außer dem, was du freiwillig eingibst.",
       h_icloud: "iCloud-Synchronisierung",
@@ -133,15 +165,30 @@
       p_music: "Die App benötigt Zugriff auf deine Apple-Music-Mediathek, um Playlists in deinem Namen zu erstellen und zu pflegen. Katalogsuchen laufen über Apples MusicKit-Framework. Die App speichert keine Apple-Music-Zugangsdaten — die Authentifizierung übernimmt ausschließlich Apple.",
       h_ads: "Werbung",
       p_ads_1: "Die kostenlose Version von Track Tailor zeigt Bannerwerbung über Google AdMob an. AdMob kann Geräte-Werbe-IDs und Nutzungsdaten zur Personalisierung erheben, sofern du der App-Tracking-Transparenz (ATT) zustimmst. Lehnst du Tracking ab, werden nicht personalisierte Anzeigen ausgespielt. Mit dem Abo „Werbung entfernen“ wird sämtliche Werbung deaktiviert.",
+      h_consent: "Einwilligung und Tracking-Erlaubnis",
+      p_consent: "Beim Start prüft die User Messaging Platform (UMP) von Google, ob an deinem Aufenthaltsort eine Einwilligung erforderlich ist (zum Beispiel im EWR, im Vereinigten Königreich oder in der Schweiz), und zeigt dann einen Einwilligungsdialog.",
+      p_att: "Außerdem fragt die App über Apples App-Tracking-Transparenz nach der Erlaubnis zum Tracking. Nur wenn du sie erteilst, kann AdMob die Werbe-ID deines Geräts nutzen, etwa für personalisierte Anzeigen.",
+      p_subscribers: "Mit einem aktiven Abo wird kein Banner angezeigt. Die Einwilligungsprüfung und die Tracking-Abfrage laufen trotzdem, und Googles Werbesoftware kann dennoch starten und Daten verarbeiten.",
+      h_addata: "Von AdMob verarbeitete Daten",
+      p_addata: "Google AdMob kann folgende Daten verarbeiten, um Anzeigen auszuliefern und zu messen, die Nutzung zu analysieren und die Werbung funktionsfähig zu halten:",
+      li_id: "Geräte-IDs (etwa die Werbe-ID)",
+      li_loc: "Ungefährer Standort",
+      li_ad: "Werbedaten (etwa welche Anzeigen gezeigt wurden)",
+      li_int: "Produktinteraktionen (etwa Tipper und Aufrufe)",
+      li_diag: "Diagnosedaten (etwa Absturz- und Leistungsdaten)",
+      p_addata_2: "Deine Playlists und deine Apple-Music-Mediathek werden nicht an AdMob weitergegeben.",
+      h_withdraw: "Einwilligung ändern oder widerrufen",
+      p_withdraw: "Wo eine Einwilligung erforderlich ist, kannst du sie jederzeit über „Datenschutzoptionen“ in den Einstellungen der App unter „Rechtliches &amp; Support“ ändern oder widerrufen.",
+      p_att_off: "Die Tracking-Erlaubnis kannst du in der Einstellungen-App unter „Datenschutz &amp; Sicherheit“ → „Tracking“ abschalten.",
       p_ads_2: 'Details findest du in der <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Datenschutzerklärung von Google</a>.',
       h_subs: "Abonnements",
       p_subs: "Abonnements werden von Apple über StoreKit abgewickelt. Achim Braml hat keinen Zugriff auf deine Zahlungsdaten. Kaufbelege werden vollständig von Apple verwaltet.",
       h_push: "Push-Benachrichtigungen",
       p_push: "Die App kann sich für Remote-Push-Benachrichtigungen registrieren, um CloudKit-Änderungssignale zu empfangen. Es werden keine Benachrichtigungsinhalte außerhalb der Apple-Infrastruktur gespeichert oder übertragen.",
       h_analytics: "Analyse und Absturzberichte",
-      p_analytics: "Die App enthält kein Drittanbieter-SDK für Analyse oder Absturzberichte. Absturzberichte können über Apples Standard-Diagnose erfasst werden, sofern du das in den iOS-Einstellungen → Datenschutz & Sicherheit → Analyse & Verbesserungen aktiviert hast.",
+      p_analytics: "Die App enthält kein eigenes SDK für Analyse oder Absturzberichte. Googles Werbe-SDK erhebt jedoch Diagnose-, Leistungs- und Interaktionsdaten, die auch für Analysen genutzt werden können (siehe „Werbung“). Absturzberichte können außerdem über Apples Standard-Diagnose erfasst werden, sofern du das in den iOS-Einstellungen → Datenschutz &amp; Sicherheit → Analyse &amp; Verbesserungen aktiviert hast.",
       h_delete: "Daten löschen",
-      p_delete: "Du kannst jederzeit alle App-Daten löschen, indem du die App von deinem Gerät entfernst. iCloud-Daten lassen sich über Einstellungen → [dein Name] → iCloud → Speicher verwalten löschen. Auf externen Servern werden keine Daten aufbewahrt.",
+      p_delete: "Du kannst die von der App auf deinem Gerät gespeicherten Daten jederzeit löschen, indem du die App entfernst. iCloud-Daten lassen sich über Einstellungen → [dein Name] → iCloud → Speicher verwalten löschen. Für die von Google verarbeiteten Daten gilt die Datenschutzerklärung von Google.",
       h_children: "Datenschutz für Kinder",
       p_children: "Track Tailor richtet sich nicht an Kinder unter 13 Jahren. Die App erhebt wissentlich keine Daten von Kindern.",
       h_changes: "Änderungen dieser Erklärung",
@@ -155,10 +202,10 @@
     es: {
       pageTitle: "Política de privacidad — Track Tailor",
       title: "Política de privacidad",
-      meta: "Última actualización: mayo de 2026 · Aplica a Track Tailor para iOS",
+      meta: "Última actualización: enero de 2027 · Aplica a Track Tailor para iOS",
       disclaimer: "Traducción ofrecida por comodidad — la versión en inglés es la vinculante.",
       h_overview: "Resumen",
-      p_overview: "Track Tailor está diseñada con la privacidad en mente. La aplicación no recopila datos personales, no opera servidores propios y no comparte información con terceros más allá de lo descrito a continuación.",
+      p_overview: "Track Tailor está diseñada con la privacidad en mente. Achim Braml no opera ningún servidor para la aplicación y no recibe tus datos. La versión gratuita muestra anuncios de Google, que trata datos tal como se describe en «Publicidad».",
       h_local: "Datos almacenados en tu dispositivo",
       p_local: "Todas las configuraciones de listas de reproducción, reglas de filtrado y el historial de sincronización se guardan localmente en tu dispositivo en una base de datos SQLite. Estos datos nunca salen de tu dispositivo, salvo a través de la sincronización con iCloud (ver más abajo), y no contienen información identificable más allá de lo que tú introduces voluntariamente.",
       h_icloud: "Sincronización con iCloud",
@@ -167,15 +214,30 @@
       p_music: "La aplicación solicita acceso a tu biblioteca de Apple Music para crear y gestionar listas en tu nombre. Las búsquedas en el catálogo se realizan mediante el framework MusicKit de Apple. La aplicación no almacena tus credenciales de Apple Music — la autenticación la gestiona íntegramente Apple.",
       h_ads: "Publicidad",
       p_ads_1: "La versión gratuita de Track Tailor muestra anuncios de banner servidos por Google AdMob. AdMob puede recopilar identificadores publicitarios del dispositivo y datos de uso para personalizar anuncios, sujeto a tu consentimiento de Transparencia de Seguimiento de Apps (ATT). Si rechazas el seguimiento, se mostrarán anuncios no personalizados. La suscripción «Quitar anuncios» elimina toda la publicidad.",
+      h_consent: "Consentimiento y permiso de seguimiento",
+      p_consent: "Al iniciarse, la User Messaging Platform (UMP) de Google comprueba si en tu ubicación se requiere tu consentimiento (por ejemplo, en el EEE, el Reino Unido o Suiza) y, en ese caso, muestra un diálogo de consentimiento.",
+      p_att: "Además, la aplicación pide permiso de seguimiento mediante la Transparencia de Seguimiento de Apps de Apple. Solo si lo concedes, AdMob puede usar el identificador publicitario de tu dispositivo, por ejemplo para mostrar anuncios personalizados.",
+      p_subscribers: "Con una suscripción activa no se muestra ningún banner. La comprobación del consentimiento y la solicitud del permiso de seguimiento se realizan igualmente, y el software publicitario de Google puede iniciarse y tratar datos.",
+      h_addata: "Datos tratados por AdMob",
+      p_addata: "Google AdMob puede tratar los siguientes datos para mostrar y medir anuncios, analizar el uso y mantener los anuncios en funcionamiento:",
+      li_id: "Identificadores del dispositivo (como el identificador publicitario)",
+      li_loc: "Ubicación aproximada",
+      li_ad: "Datos publicitarios (como los anuncios mostrados)",
+      li_int: "Interacciones con el producto (como toques y visualizaciones)",
+      li_diag: "Datos de diagnóstico (como datos de fallos y rendimiento)",
+      p_addata_2: "Tus listas de reproducción y tu biblioteca de Apple Music no se transmiten a AdMob.",
+      h_withdraw: "Cambiar o retirar el consentimiento",
+      p_withdraw: "Cuando se requiere consentimiento, puedes cambiarlo o retirarlo en cualquier momento mediante «Opciones de privacidad» en los ajustes de la aplicación, en «Aviso legal y soporte».",
+      p_att_off: "Puedes desactivar el permiso de seguimiento en la app Ajustes, en Privacidad y seguridad → Rastreo.",
       p_ads_2: 'Para más detalles sobre cómo utiliza los datos Google, consulta la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de privacidad de Google</a>.',
       h_subs: "Suscripciones",
       p_subs: "Las compras de suscripción las procesa Apple a través de StoreKit. Achim Braml no tiene acceso a tus datos de pago. Los registros de compra los gestiona enteramente Apple.",
       h_push: "Notificaciones push",
       p_push: "La aplicación puede registrarse para notificaciones push remotas con el fin de recibir señales de cambios de CloudKit. No se almacena ni transmite contenido de notificaciones fuera de la infraestructura de Apple.",
       h_analytics: "Analítica e informes de errores",
-      p_analytics: "La aplicación no incluye ningún SDK de analítica o informes de errores de terceros. Apple puede recopilar informes de fallos a través de su sistema estándar de diagnóstico si has dado tu consentimiento en Ajustes de iOS → Privacidad → Análisis y mejoras.",
+      p_analytics: "La aplicación no incluye ningún SDK propio de analítica o de informes de errores. Sin embargo, el SDK publicitario de Google recopila datos de diagnóstico, rendimiento e interacción, que también pueden usarse con fines analíticos (véase «Publicidad»). Apple también puede recopilar informes de fallos a través de su sistema estándar de diagnóstico si has dado tu consentimiento en Ajustes de iOS → Privacidad → Análisis y mejoras.",
       h_delete: "Eliminación de datos",
-      p_delete: "Puedes borrar todos los datos de la aplicación en cualquier momento eliminándola de tu dispositivo. Los datos de iCloud se pueden eliminar desde Ajustes → [tu nombre] → iCloud → Gestionar almacenamiento. No se conserva ningún dato en servidores externos.",
+      p_delete: "Puedes borrar en cualquier momento los datos que la aplicación guarda en tu dispositivo eliminándola. Los datos de iCloud se pueden eliminar desde Ajustes → [tu nombre] → iCloud → Gestionar almacenamiento. Los datos tratados por Google se rigen por la política de privacidad de Google.",
       h_children: "Privacidad de los menores",
       p_children: "Track Tailor no está dirigida a menores de 13 años. La aplicación no recopila a sabiendas datos de menores.",
       h_changes: "Cambios en esta política",
@@ -189,10 +251,10 @@
     fr: {
       pageTitle: "Politique de confidentialité — Track Tailor",
       title: "Politique de confidentialité",
-      meta: "Dernière mise à jour : mai 2026 · S’applique à Track Tailor pour iOS",
+      meta: "Dernière mise à jour : janvier 2027 · S’applique à Track Tailor pour iOS",
       disclaimer: "Traduction fournie à titre indicatif — la version anglaise fait foi.",
       h_overview: "Vue d’ensemble",
-      p_overview: "Track Tailor est conçue dans le respect de la vie privée. L’application ne collecte aucune donnée personnelle, n’exploite aucun serveur et ne partage aucune information avec des tiers en dehors de ce qui est décrit ci-dessous.",
+      p_overview: "Track Tailor est conçue dans le respect de la vie privée. Achim Braml n’exploite aucun serveur pour l’application et ne reçoit pas vos données. La version gratuite affiche des publicités de Google, qui traite des données comme décrit sous « Publicité ».",
       h_local: "Données stockées sur votre appareil",
       p_local: "Toutes les configurations de listes de lecture, règles de filtrage et historiques de synchronisation sont stockés localement sur votre appareil dans une base de données SQLite. Ces données ne quittent jamais votre appareil, sauf via la synchronisation iCloud (voir ci-dessous), et ne contiennent aucune information personnellement identifiable au-delà de ce que vous saisissez volontairement.",
       h_icloud: "Synchronisation iCloud",
@@ -201,15 +263,30 @@
       p_music: "L’application demande l’accès à votre bibliothèque Apple Music pour créer et gérer des listes de lecture en votre nom. Les recherches dans le catalogue passent par le framework MusicKit d’Apple. L’application ne stocke pas vos identifiants Apple Music — l’authentification est entièrement gérée par Apple.",
       h_ads: "Publicité",
       p_ads_1: "La version gratuite de Track Tailor affiche des bannières publicitaires servies par Google AdMob. AdMob peut collecter des identifiants publicitaires et des données d’usage pour personnaliser les annonces, sous réserve de votre consentement à la Transparence du suivi des apps (ATT). Si vous refusez le suivi, des publicités non personnalisées sont affichées. L’abonnement « Supprimer les publicités » désactive toute publicité.",
+      h_consent: "Consentement et autorisation de suivi",
+      p_consent: "Au lancement, la User Messaging Platform (UMP) de Google vérifie si votre consentement est requis là où vous vous trouvez (par exemple dans l’EEE, au Royaume-Uni ou en Suisse) et affiche alors une boîte de dialogue de consentement.",
+      p_att: "L’application demande également l’autorisation de suivi via la Transparence du suivi par les apps d’Apple. Ce n’est que si vous l’accordez qu’AdMob peut utiliser l’identifiant publicitaire de votre appareil, par exemple pour afficher des publicités personnalisées.",
+      p_subscribers: "Avec un abonnement actif, aucune bannière n’est affichée. La vérification du consentement et la demande d’autorisation de suivi ont tout de même lieu, et le logiciel publicitaire de Google peut néanmoins démarrer et traiter des données.",
+      h_addata: "Données traitées par AdMob",
+      p_addata: "Google AdMob peut traiter les données suivantes pour diffuser et mesurer les publicités, analyser l’utilisation et assurer le fonctionnement des publicités :",
+      li_id: "Identifiants de l’appareil (comme l’identifiant publicitaire)",
+      li_loc: "Localisation approximative",
+      li_ad: "Données publicitaires (comme les publicités affichées)",
+      li_int: "Interactions avec le produit (comme les touchers et les vues)",
+      li_diag: "Données de diagnostic (comme les données de plantage et de performance)",
+      p_addata_2: "Vos listes de lecture et votre bibliothèque Apple Music ne sont pas transmises à AdMob.",
+      h_withdraw: "Modifier ou retirer votre consentement",
+      p_withdraw: "Lorsque le consentement est requis, vous pouvez le modifier ou le retirer à tout moment via « Options de confidentialité » dans les réglages de l’application, sous « Mentions légales et assistance ».",
+      p_att_off: "Vous pouvez désactiver l’autorisation de suivi dans l’app Réglages, sous Confidentialité et sécurité → Suivi.",
       p_ads_2: 'Pour plus de détails sur l’utilisation des données par Google, consultez la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Politique de confidentialité de Google</a>.',
       h_subs: "Abonnements",
       p_subs: "Les abonnements sont traités par Apple via StoreKit. Achim Braml n’a pas accès à vos informations de paiement. Les enregistrements d’achat sont entièrement gérés par Apple.",
       h_push: "Notifications push",
       p_push: "L’application peut s’enregistrer pour des notifications push distantes afin de recevoir les signaux de changement CloudKit. Aucun contenu de notification n’est stocké ni transmis en dehors de l’infrastructure Apple.",
       h_analytics: "Analyses et rapports d’incidents",
-      p_analytics: "L’application n’intègre aucun SDK d’analyse ni de rapport d’incident tiers. Les rapports d’incidents peuvent être collectés par les outils de diagnostic standard d’Apple si vous y avez consenti dans Réglages iOS → Confidentialité → Analyse et améliorations.",
+      p_analytics: "L’application n’intègre aucun SDK propre d’analyse ou de rapport d’incident. Le SDK publicitaire de Google collecte toutefois des données de diagnostic, de performance et d’interaction, qui peuvent aussi servir à des fins d’analyse (voir « Publicité »). Les rapports d’incidents peuvent également être collectés par les outils de diagnostic standard d’Apple si vous y avez consenti dans Réglages iOS → Confidentialité → Analyse et améliorations.",
       h_delete: "Suppression des données",
-      p_delete: "Vous pouvez supprimer toutes les données de l’application à tout moment en la désinstallant. Les données iCloud peuvent être supprimées via Réglages → [votre nom] → iCloud → Gérer le stockage. Aucune donnée n’est conservée sur un serveur externe.",
+      p_delete: "Vous pouvez supprimer à tout moment les données que l’application enregistre sur votre appareil en la désinstallant. Les données iCloud peuvent être supprimées via Réglages → [votre nom] → iCloud → Gérer le stockage. Les données traitées par Google sont régies par la politique de confidentialité de Google.",
       h_children: "Confidentialité des enfants",
       p_children: "Track Tailor n’est pas destinée aux enfants de moins de 13 ans. L’application ne collecte sciemment aucune donnée de mineurs.",
       h_changes: "Modifications de cette politique",
